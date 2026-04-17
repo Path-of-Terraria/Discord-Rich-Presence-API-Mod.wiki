@@ -19,6 +19,7 @@ You do not need to set up a custom Discord application just to use the mod norma
 On load, the mod creates a Discord RPC client with its built-in default application ID:
 
 - `1351686373786255431`
+
 This discord application is owned by the Path of Terraria team and only handles Overworld images. We suggest you may and wire up your own for your own images.
 
 By default, the client config currently starts with:
